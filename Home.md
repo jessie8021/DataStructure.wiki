@@ -1,4 +1,4 @@
-1. [선형배열(Linear Array)](https://github.com/jessie8021/DataStructure/blob/main/linearArray.py)(Linear Array)
+1. [선형배열(Linear Array)](https://github.com/jessie8021/DataStructure/blob/main/linearArray.py)
 2. 정렬과 탐색(Sorting & Searching)
 3. 재귀 알고리즘(Recursive Algorithms)
 4. 연결 리스트(Linked Lists)
