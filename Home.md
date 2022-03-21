@@ -10,6 +10,6 @@
 10. [우선순위 큐(Priority Queues)](https://github.com/jessie8021/DataStructure/blob/main/priorityQueues.py)
 11. [이진 트리(Binary Trees)](https://github.com/jessie8021/DataStructure/blob/main/binaryTree.py)
 12. [이진 탐색 트리(Binary Search Trees)](https://github.com/jessie8021/DataStructure/blob/main/binarySearchTrees.py)
-13. 힙(Heaps)
+13. [힙(Heaps)](https://github.com/jessie8021/DataStructure/blob/main/heaps.py)
 
 
