@@ -5,7 +5,7 @@
 5. [연결 리스트(Linked Lists - dummy head를 가지는 연결리스트)](https://github.com/jessie8021/DataStructure/blob/main/dummyHead_linkedList.py)
 6. [양방향 연결 리스트(Doubly Lined Lists)](https://github.com/jessie8021/DataStructure/blob/main/doublyLinkedList.py)
 7. [스택(Stacks)](https://github.com/jessie8021/DataStructure/blob/main/stacks.py)
-8. 큐(Queues)
+8. [큐(Queues)](https://github.com/jessie8021/DataStructure/blob/main/queues.py)
 9. 환형 큐(Circular Queues)
 10. 우선순위 큐(Priority Queues)
 11. 이진 트리(Binary Trees)
