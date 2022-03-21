@@ -1,6 +1,6 @@
 1. [선형배열(Linear Array)](https://github.com/jessie8021/DataStructure/blob/main/linearArray.py)
 2. [정렬과 탐색(Sorting & Searching)](https://github.com/jessie8021/DataStructure/blob/main/sorting_searching.py)
-3. 재귀 알고리즘(Recursive Algorithms)
+3. [재귀 알고리즘(Recursive Algorithms)](https://github.com/jessie8021/DataStructure/blob/main/recursive_aglorithms.py)
 4. 연결 리스트(Linked Lists)
 5. 연결 리스트(Linked Lists - dummy head를 가지는 연결리스트)
 6. 양방향 연결 리스트(Doubly Lined Lists)
